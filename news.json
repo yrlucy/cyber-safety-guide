@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-01T02:31:57+00:00",
+  "updated_at": "2026-12-02T02:51:55+00:00",
   "items": [
+    {
+      "title": "Nextgen Healthcare Mirth Connect",
+      "source": "美國 CISA",
+      "date": "2026-12-01",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01"
+    },
+    {
+      "title": "OFFIS DCMTK (DICOM Toolkit)",
+      "source": "美國 CISA",
+      "date": "2026-12-01",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+      "title_zh": "OFFIS DCMTK（DICOM 工具組）"
+    },
+    {
+      "title": "WAGO OS Linux",
+      "source": "美國 CISA",
+      "date": "2026-12-01",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01"
+    },
+    {
+      "title": "NCSC statement on recent post-quantum cryptography research",
+      "source": "英國 NCSC",
+      "date": "2026-12-01",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+      "title_zh": "英國國家網路安全中心 (NCSC) 關於近期後量子密碼學研究的宣告"
+    },
     {
       "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
       "source": "美國 CISA",
@@ -100,41 +126,6 @@
       "title_zh": "CISA 將四項已知遭利用的漏洞加入目錄"
     },
     {
-      "title": "Critical Java Vulnerability Requires Immediate Patching",
-      "source": "美國 CISA",
-      "date": "2026-11-17",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching",
-      "title_zh": "Java 嚴重漏洞需要立即修補"
-    },
-    {
-      "title": "Dorsett Controls InfoScan",
-      "source": "美國 CISA",
-      "date": "2026-11-17",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-01",
-      "title_zh": "Dorsett Controls InfoScan 系統"
-    },
-    {
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "source": "美國 CISA",
-      "date": "2026-11-17",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "title_zh": "CISA 將一個已知遭攻擊的漏洞新增至目錄"
-    },
-    {
-      "title": "Siemens Mendix Studio Pro",
-      "source": "美國 CISA",
-      "date": "2026-11-17",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-05",
-      "title_zh": "西門子 Mendix Studio Pro"
-    },
-    {
-      "title": "Siemens .NET Client Library for SIMATIC S7 Webserver API",
-      "source": "美國 CISA",
-      "date": "2026-11-17",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-02",
-      "title_zh": "適用於 SIMATIC S7 Webserver API 的西門子 .NET 使用者端程式庫"
-    },
-    {
       "title": "Siemens RUGGEDCOM APE1808",
       "source": "美國 CISA",
       "date": "2026-11-17",
@@ -149,11 +140,25 @@
       "title_zh": "西門子工業軟體產品"
     },
     {
-      "title": "Siemens meta-iot2050",
+      "title": "Siemens Industrial Automation Software Products",
       "source": "美國 CISA",
       "date": "2026-11-17",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-11",
-      "title_zh": "西門子 meta-iot2050"
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03",
+      "title_zh": "西門子工業自動化軟體產品"
+    },
+    {
+      "title": "Critical Java Vulnerability Requires Immediate Patching",
+      "source": "美國 CISA",
+      "date": "2026-11-17",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching",
+      "title_zh": "Java 嚴重漏洞需要立即修補"
+    },
+    {
+      "title": "Siemens .NET Client Library for SIMATIC S7 Webserver API",
+      "source": "美國 CISA",
+      "date": "2026-11-17",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-02",
+      "title_zh": "適用於 SIMATIC S7 Webserver API 的西門子 .NET 使用者端程式庫"
     },
     {
       "title": "Siemens SIMATIC WinCC",
@@ -163,6 +168,27 @@
       "title_zh": "西門子 SIMATIC WinCC"
     },
     {
+      "title": "Siemens Mendix Studio Pro",
+      "source": "美國 CISA",
+      "date": "2026-11-17",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-05",
+      "title_zh": "西門子 Mendix Studio Pro"
+    },
+    {
+      "title": "Siemens meta-iot2050",
+      "source": "美國 CISA",
+      "date": "2026-11-17",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-11",
+      "title_zh": "西門子 meta-iot2050"
+    },
+    {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "source": "美國 CISA",
+      "date": "2026-11-17",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "title_zh": "CISA 將一個已知遭攻擊的漏洞新增至目錄"
+    },
+    {
       "title": "Siemens Simcenter Femap",
       "source": "美國 CISA",
       "date": "2026-11-17",
@@ -170,46 +196,18 @@
       "title_zh": "西門子 Simcenter Femap"
     },
     {
+      "title": "Dorsett Controls InfoScan",
+      "source": "美國 CISA",
+      "date": "2026-11-17",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-01",
+      "title_zh": "Dorsett Controls InfoScan 系統"
+    },
+    {
       "title": "Siemens ROS#",
       "source": "美國 CISA",
       "date": "2026-11-17",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-06",
       "title_zh": "西門子 ROS#"
-    },
-    {
-      "title": "Siemens SIMATIC",
-      "source": "美國 CISA",
-      "date": "2026-11-17",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-08",
-      "title_zh": "西門子 SIMATIC"
-    },
-    {
-      "title": "Siemens Industrial Automation Software Products",
-      "source": "美國 CISA",
-      "date": "2026-11-17",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03",
-      "title_zh": "西門子工業自動化軟體產品"
-    },
-    {
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "source": "美國 CISA",
-      "date": "2026-11-13",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/13/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "title_zh": "CISA 將兩個已知遭攻擊的漏洞新增至目錄"
-    },
-    {
-      "title": "Siemens RUGGEDCOM APE1808",
-      "source": "美國 CISA",
-      "date": "2026-11-12",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-04",
-      "title_zh": "西門子 RUGGEDCOM APE1808"
-    },
-    {
-      "title": "Siemens Desigo, Gridscale",
-      "source": "美國 CISA",
-      "date": "2026-11-12",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-02",
-      "title_zh": "西門子 Desigo、Gridscale"
     }
   ]
 }
