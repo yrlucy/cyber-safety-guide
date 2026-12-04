@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-03T03:03:37+00:00",
+  "updated_at": "2026-12-04T02:50:05+00:00",
   "items": [
+    {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "source": "美國 CISA",
+      "date": "2026-12-03",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "title_zh": "CISA 將一個已知遭攻擊的漏洞新增至目錄"
+    },
     {
       "title": "Defense Critical Infrastructure Community Coordination Guide",
       "source": "美國 CISA",
@@ -112,18 +119,18 @@
       "title_zh": "CISA 將四項已知遭利用的漏洞加入目錄"
     },
     {
-      "title": "Elecbrakes EB2, VM1, ELBC2000",
-      "source": "美國 CISA",
-      "date": "2026-11-19",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02",
-      "title_zh": "Elecbrakes EB2、VM1、ELBC2000 資安公告"
-    },
-    {
       "title": "libumqtt",
       "source": "美國 CISA",
       "date": "2026-11-19",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-03",
       "title_zh": "libumqtt 資安公告"
+    },
+    {
+      "title": "Elecbrakes EB2, VM1, ELBC2000",
+      "source": "美國 CISA",
+      "date": "2026-11-19",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02",
+      "title_zh": "Elecbrakes EB2、VM1、ELBC2000 資安公告"
     },
     {
       "title": "Autonomy Logic OpenPLC Runtime",
@@ -140,11 +147,11 @@
       "title_zh": "CISA 將四項已知遭利用的漏洞加入目錄"
     },
     {
-      "title": "Siemens SIMATIC WinCC",
+      "title": "Siemens RUGGEDCOM APE1808",
       "source": "美國 CISA",
       "date": "2026-11-17",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-09",
-      "title_zh": "西門子 SIMATIC WinCC"
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07",
+      "title_zh": "西門子 RUGGEDCOM APE1808"
     },
     {
       "title": "Dorsett Controls InfoScan",
@@ -194,13 +201,6 @@
       "date": "2026-11-17",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04",
       "title_zh": "西門子工業軟體產品"
-    },
-    {
-      "title": "Siemens RUGGEDCOM APE1808",
-      "source": "美國 CISA",
-      "date": "2026-11-17",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07",
-      "title_zh": "西門子 RUGGEDCOM APE1808"
     },
     {
       "title": "Siemens Industrial Automation Software Products",
