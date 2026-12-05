@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-04T02:50:05+00:00",
+  "updated_at": "2026-12-05T01:57:50+00:00",
   "items": [
+    {
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "source": "美國 CISA",
+      "date": "2026-12-04",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "title_zh": "CISA 將三項已知遭攻擊的漏洞新增至目錄"
+    },
     {
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
       "source": "美國 CISA",
@@ -119,11 +126,11 @@
       "title_zh": "CISA 將四項已知遭利用的漏洞加入目錄"
     },
     {
-      "title": "libumqtt",
+      "title": "Autonomy Logic OpenPLC Runtime",
       "source": "美國 CISA",
       "date": "2026-11-19",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-03",
-      "title_zh": "libumqtt 資安公告"
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-01",
+      "title_zh": "Autonomy Logic OpenPLC Runtime 資安公告"
     },
     {
       "title": "Elecbrakes EB2, VM1, ELBC2000",
@@ -133,11 +140,11 @@
       "title_zh": "Elecbrakes EB2、VM1、ELBC2000 資安公告"
     },
     {
-      "title": "Autonomy Logic OpenPLC Runtime",
+      "title": "libumqtt",
       "source": "美國 CISA",
       "date": "2026-11-19",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-01",
-      "title_zh": "Autonomy Logic OpenPLC Runtime 資安公告"
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-03",
+      "title_zh": "libumqtt 資安公告"
     },
     {
       "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
@@ -147,39 +154,11 @@
       "title_zh": "CISA 將四項已知遭利用的漏洞加入目錄"
     },
     {
-      "title": "Siemens RUGGEDCOM APE1808",
+      "title": "Critical Java Vulnerability Requires Immediate Patching",
       "source": "美國 CISA",
       "date": "2026-11-17",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07",
-      "title_zh": "西門子 RUGGEDCOM APE1808"
-    },
-    {
-      "title": "Dorsett Controls InfoScan",
-      "source": "美國 CISA",
-      "date": "2026-11-17",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-01",
-      "title_zh": "Dorsett Controls InfoScan 系統"
-    },
-    {
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "source": "美國 CISA",
-      "date": "2026-11-17",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "title_zh": "CISA 將一個已知遭攻擊的漏洞新增至目錄"
-    },
-    {
-      "title": "Siemens meta-iot2050",
-      "source": "美國 CISA",
-      "date": "2026-11-17",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-11",
-      "title_zh": "西門子 meta-iot2050"
-    },
-    {
-      "title": "Siemens Mendix Studio Pro",
-      "source": "美國 CISA",
-      "date": "2026-11-17",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-05",
-      "title_zh": "西門子 Mendix Studio Pro"
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching",
+      "title_zh": "Java 嚴重漏洞需要立即修補"
     },
     {
       "title": "Siemens .NET Client Library for SIMATIC S7 Webserver API",
@@ -189,11 +168,32 @@
       "title_zh": "適用於 SIMATIC S7 Webserver API 的西門子 .NET 使用者端程式庫"
     },
     {
-      "title": "Critical Java Vulnerability Requires Immediate Patching",
+      "title": "Siemens RUGGEDCOM APE1808",
       "source": "美國 CISA",
       "date": "2026-11-17",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching",
-      "title_zh": "Java 嚴重漏洞需要立即修補"
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07",
+      "title_zh": "西門子 RUGGEDCOM APE1808"
+    },
+    {
+      "title": "Siemens Mendix Studio Pro",
+      "source": "美國 CISA",
+      "date": "2026-11-17",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-05",
+      "title_zh": "西門子 Mendix Studio Pro"
+    },
+    {
+      "title": "Siemens meta-iot2050",
+      "source": "美國 CISA",
+      "date": "2026-11-17",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-11",
+      "title_zh": "西門子 meta-iot2050"
+    },
+    {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "source": "美國 CISA",
+      "date": "2026-11-17",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "title_zh": "CISA 將一個已知遭攻擊的漏洞新增至目錄"
     },
     {
       "title": "Siemens Industrial Software Products",
@@ -203,11 +203,11 @@
       "title_zh": "西門子工業軟體產品"
     },
     {
-      "title": "Siemens Industrial Automation Software Products",
+      "title": "Dorsett Controls InfoScan",
       "source": "美國 CISA",
       "date": "2026-11-17",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03",
-      "title_zh": "西門子工業自動化軟體產品"
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-01",
+      "title_zh": "Dorsett Controls InfoScan 系統"
     }
   ]
 }
