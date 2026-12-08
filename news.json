@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-05T01:57:50+00:00",
+  "updated_at": "2026-12-08T01:51:46+00:00",
   "items": [
+    {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "source": "美國 CISA",
+      "date": "2026-12-07",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "title_zh": "CISA 將一個已知遭攻擊的漏洞新增至目錄中"
+    },
     {
       "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
       "source": "美國 CISA",
@@ -154,11 +161,11 @@
       "title_zh": "CISA 將四項已知遭利用的漏洞加入目錄"
     },
     {
-      "title": "Critical Java Vulnerability Requires Immediate Patching",
+      "title": "Siemens Industrial Automation Software Products",
       "source": "美國 CISA",
       "date": "2026-11-17",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching",
-      "title_zh": "Java 嚴重漏洞需要立即修補"
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03",
+      "title_zh": "西門子工業自動化軟體產品"
     },
     {
       "title": "Siemens .NET Client Library for SIMATIC S7 Webserver API",
@@ -194,13 +201,6 @@
       "date": "2026-11-17",
       "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/cisa-adds-one-known-exploited-vulnerability-catalog",
       "title_zh": "CISA 將一個已知遭攻擊的漏洞新增至目錄"
-    },
-    {
-      "title": "Siemens Industrial Software Products",
-      "source": "美國 CISA",
-      "date": "2026-11-17",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04",
-      "title_zh": "西門子工業軟體產品"
     },
     {
       "title": "Dorsett Controls InfoScan",
