@@ -1,38 +1,19 @@
 {
-  "updated_at": "2026-12-09T01:53:04+00:00",
+  "updated_at": "2026-12-10T02:20:36+00:00",
   "items": [
     {
-      "title": "Siemens Mendix OIDC Provider",
+      "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
       "source": "美國 CISA",
-      "date": "2026-12-08",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
-      "title_zh": "Siemens Mendix OIDC 提供者"
+      "date": "2026-12-09",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+      "title_zh": "CISA 將六個已知遭攻擊的漏洞新增至目錄"
     },
     {
-      "title": "CISA Malcolm",
-      "source": "美國 CISA",
-      "date": "2026-12-08",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02"
-    },
-    {
-      "title": "Hitachi Energy RTU500 series CMU",
-      "source": "美國 CISA",
-      "date": "2026-12-08",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
-      "title_zh": "日立能源 RTU500 系列 CMU"
-    },
-    {
-      "title": "Siemens Desigo CC, Siveillance Control",
-      "source": "美國 CISA",
-      "date": "2026-12-08",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
-      "title_zh": "西門子 Desigo CC、Siveillance Control"
-    },
-    {
-      "title": "CEFALY Connected",
-      "source": "美國 CISA",
-      "date": "2026-12-08",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01"
+      "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
+      "source": "英國 NCSC",
+      "date": "2026-12-09",
+      "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+      "title_zh": "對影響 Microsoft .NET Framework ASP.NET 的漏洞進行主動攻擊"
     },
     {
       "title": "Siemens Industrial Edge Management Pro/Virtual",
@@ -42,11 +23,17 @@
       "title_zh": "西門子工業邊緣管理專業版／虛擬版"
     },
     {
-      "title": "Schneider Electric Oracle Java SE and OpenJDK",
+      "title": "Siemens Mendix OIDC Provider",
       "source": "美國 CISA",
       "date": "2026-12-08",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
-      "title_zh": "Schneider Electric Oracle Java SE 和 OpenJDK"
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+      "title_zh": "Siemens Mendix OIDC 提供者"
+    },
+    {
+      "title": "CEFALY Connected",
+      "source": "美國 CISA",
+      "date": "2026-12-08",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01"
     },
     {
       "title": "Siemens Mendix Runtime",
@@ -61,6 +48,33 @@
       "date": "2026-12-08",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
       "title_zh": "西門子工業邊緣運算"
+    },
+    {
+      "title": "Schneider Electric Oracle Java SE and OpenJDK",
+      "source": "美國 CISA",
+      "date": "2026-12-08",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+      "title_zh": "Schneider Electric Oracle Java SE 和 OpenJDK"
+    },
+    {
+      "title": "Siemens Desigo CC, Siveillance Control",
+      "source": "美國 CISA",
+      "date": "2026-12-08",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+      "title_zh": "西門子 Desigo CC、Siveillance Control"
+    },
+    {
+      "title": "Hitachi Energy RTU500 series CMU",
+      "source": "美國 CISA",
+      "date": "2026-12-08",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+      "title_zh": "日立能源 RTU500 系列 CMU"
+    },
+    {
+      "title": "CISA Malcolm",
+      "source": "美國 CISA",
+      "date": "2026-12-08",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02"
     },
     {
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
@@ -98,6 +112,12 @@
       "title_zh": "英國國家網路安全中心 (NCSC) 建議緊急採取行動，以遷移至後量子密碼學"
     },
     {
+      "title": "WAGO OS Linux",
+      "source": "美國 CISA",
+      "date": "2026-12-01",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01"
+    },
+    {
       "title": "Nextgen Healthcare Mirth Connect",
       "source": "美國 CISA",
       "date": "2026-12-01",
@@ -109,12 +129,6 @@
       "date": "2026-12-01",
       "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
       "title_zh": "OFFIS DCMTK（DICOM 工具組）"
-    },
-    {
-      "title": "WAGO OS Linux",
-      "source": "美國 CISA",
-      "date": "2026-12-01",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01"
     },
     {
       "title": "NCSC statement on recent post-quantum cryptography research",
@@ -159,18 +173,18 @@
       "title_zh": "CISA 將三項已知遭攻擊的漏洞新增至目錄"
     },
     {
-      "title": "AutomationDirect C-More EA9 Programming Software",
-      "source": "美國 CISA",
-      "date": "2026-11-24",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01",
-      "title_zh": "AutomationDirect C-More EA9 程式設計軟體"
-    },
-    {
       "title": "Danfoss AK-SM 8xxA Series",
       "source": "美國 CISA",
       "date": "2026-11-24",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03",
       "title_zh": "丹佛斯 AK-SM 8xxA 系列"
+    },
+    {
+      "title": "AutomationDirect C-More EA9 Programming Software",
+      "source": "美國 CISA",
+      "date": "2026-11-24",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01",
+      "title_zh": "AutomationDirect C-More EA9 程式設計軟體"
     },
     {
       "title": "Schneider Electric EcoStruxure Power Build Rapsody software",
@@ -192,20 +206,6 @@
       "date": "2026-11-20",
       "url": "https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog",
       "title_zh": "CISA 將四項已知遭利用的漏洞加入目錄"
-    },
-    {
-      "title": "libumqtt",
-      "source": "美國 CISA",
-      "date": "2026-11-19",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-03",
-      "title_zh": "libumqtt 資安公告"
-    },
-    {
-      "title": "Autonomy Logic OpenPLC Runtime",
-      "source": "美國 CISA",
-      "date": "2026-11-19",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-01",
-      "title_zh": "Autonomy Logic OpenPLC Runtime 資安公告"
     }
   ]
 }
