@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-11T02:14:10+00:00",
+  "updated_at": "2026-12-12T02:12:12+00:00",
   "items": [
+    {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "source": "美國 CISA",
+      "date": "2026-12-11",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "title_zh": "CISA 將一個已知遭攻擊的漏洞新增至目錄"
+    },
     {
       "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
       "source": "美國 CISA",
@@ -56,10 +63,10 @@
       "title_zh": "邁瑞 TE5、TE7、TE7 Max 超音波儀"
     },
     {
-      "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
+      "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
       "source": "美國 CISA",
       "date": "2026-12-10",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
       "title_zh": "影響 ASP.NET 和 .NET Framework 的重大漏洞需要立即修補"
     },
     {
@@ -84,24 +91,10 @@
       "title_zh": "Schneider Electric Oracle Java SE 和 OpenJDK"
     },
     {
-      "title": "Siemens Desigo CC, Siveillance Control",
-      "source": "美國 CISA",
-      "date": "2026-12-08",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
-      "title_zh": "西門子 Desigo CC、Siveillance Control"
-    },
-    {
       "title": "CISA Malcolm",
       "source": "美國 CISA",
       "date": "2026-12-08",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02"
-    },
-    {
-      "title": "Siemens Industrial Edge",
-      "source": "美國 CISA",
-      "date": "2026-12-08",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
-      "title_zh": "西門子工業邊緣運算"
     },
     {
       "title": "Siemens Industrial Edge Management Pro/Virtual",
@@ -118,13 +111,6 @@
       "title_zh": "日立能源 RTU500 系列 CMU"
     },
     {
-      "title": "Siemens Mendix Runtime",
-      "source": "美國 CISA",
-      "date": "2026-12-08",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
-      "title_zh": "Siemens Mendix 執行階段"
-    },
-    {
       "title": "Siemens Mendix OIDC Provider",
       "source": "美國 CISA",
       "date": "2026-12-08",
@@ -136,6 +122,27 @@
       "source": "美國 CISA",
       "date": "2026-12-08",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01"
+    },
+    {
+      "title": "Siemens Desigo CC, Siveillance Control",
+      "source": "美國 CISA",
+      "date": "2026-12-08",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+      "title_zh": "西門子 Desigo CC、Siveillance Control"
+    },
+    {
+      "title": "Siemens Mendix Runtime",
+      "source": "美國 CISA",
+      "date": "2026-12-08",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
+      "title_zh": "Siemens Mendix 執行階段"
+    },
+    {
+      "title": "Siemens Industrial Edge",
+      "source": "美國 CISA",
+      "date": "2026-12-08",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
+      "title_zh": "西門子工業邊緣運算"
     },
     {
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
@@ -198,13 +205,6 @@
       "date": "2026-12-01",
       "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
       "title_zh": "英國國家網路安全中心 (NCSC) 關於近期後量子密碼學研究的宣告"
-    },
-    {
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "source": "美國 CISA",
-      "date": "2026-11-30",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "title_zh": "CISA 將兩個已知遭攻擊的漏洞新增至目錄"
     }
   ]
 }
