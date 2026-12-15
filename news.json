@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-12T02:12:12+00:00",
+  "updated_at": "2026-12-15T02:11:29+00:00",
   "items": [
+    {
+      "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
+      "source": "美國 CISA",
+      "date": "2026-12-14",
+      "url": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
+      "title_zh": "G7 網路安全工作小組關於強化中小企業網路安全能力的宣告"
+    },
     {
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
       "source": "美國 CISA",
@@ -198,13 +205,6 @@
       "source": "美國 CISA",
       "date": "2026-12-01",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01"
-    },
-    {
-      "title": "NCSC statement on recent post-quantum cryptography research",
-      "source": "英國 NCSC",
-      "date": "2026-12-01",
-      "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
-      "title_zh": "英國國家網路安全中心 (NCSC) 關於近期後量子密碼學研究的宣告"
     }
   ]
 }
