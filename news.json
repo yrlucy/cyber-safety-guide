@@ -1,183 +1,12 @@
 {
-  "updated_at": "2026-12-15T02:11:29+00:00",
+  "updated_at": "2026-12-16T01:39:34+00:00",
   "items": [
-    {
-      "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
-      "source": "美國 CISA",
-      "date": "2026-12-14",
-      "url": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
-      "title_zh": "G7 網路安全工作小組關於強化中小企業網路安全能力的宣告"
-    },
-    {
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "source": "美國 CISA",
-      "date": "2026-12-11",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "title_zh": "CISA 將一個已知遭攻擊的漏洞新增至目錄"
-    },
-    {
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "source": "美國 CISA",
-      "date": "2026-12-10",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "title_zh": "CISA 將四項已知遭利用的漏洞加入目錄"
-    },
-    {
-      "title": "Systerel S2OPC",
-      "source": "美國 CISA",
-      "date": "2026-12-10",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06"
-    },
-    {
-      "title": "Sunhillo Sureline",
-      "source": "美國 CISA",
-      "date": "2026-12-10",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05"
-    },
-    {
-      "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
-      "source": "美國 CISA",
-      "date": "2026-12-10",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
-      "title_zh": "Cirrus Link Solutions, LLC. 適用於 Inductive Automation Ignition 的 MQTT Engine 模組"
-    },
-    {
-      "title": "Dynon SkyView HDX EFIS",
-      "source": "美國 CISA",
-      "date": "2026-12-10",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
-      "title_zh": "Dynon SkyView HDX 飛行儀表系統 (EFIS)"
-    },
-    {
-      "title": "Sungrow Logger1000A",
-      "source": "美國 CISA",
-      "date": "2026-12-10",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
-      "title_zh": "禾康 Logger1000A"
-    },
-    {
-      "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
-      "source": "美國 CISA",
-      "date": "2026-12-10",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
-      "title_zh": "CyberPower Systems PowerPanel 商務版 (PPBE)"
-    },
-    {
-      "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
-      "source": "美國 CISA",
-      "date": "2026-12-10",
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
-      "title_zh": "邁瑞 TE5、TE7、TE7 Max 超音波儀"
-    },
-    {
-      "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
-      "source": "美國 CISA",
-      "date": "2026-12-10",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
-      "title_zh": "影響 ASP.NET 和 .NET Framework 的重大漏洞需要立即修補"
-    },
-    {
-      "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
-      "source": "美國 CISA",
-      "date": "2026-12-09",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
-      "title_zh": "CISA 將六個已知遭攻擊的漏洞新增至目錄"
-    },
     {
       "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
       "source": "英國 NCSC",
       "date": "2026-12-09",
       "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
       "title_zh": "對影響 Microsoft .NET Framework ASP.NET 的漏洞進行主動攻擊"
-    },
-    {
-      "title": "Schneider Electric Oracle Java SE and OpenJDK",
-      "source": "美國 CISA",
-      "date": "2026-12-08",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
-      "title_zh": "Schneider Electric Oracle Java SE 和 OpenJDK"
-    },
-    {
-      "title": "CISA Malcolm",
-      "source": "美國 CISA",
-      "date": "2026-12-08",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02"
-    },
-    {
-      "title": "Siemens Industrial Edge Management Pro/Virtual",
-      "source": "美國 CISA",
-      "date": "2026-12-08",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
-      "title_zh": "西門子工業邊緣管理專業版／虛擬版"
-    },
-    {
-      "title": "Hitachi Energy RTU500 series CMU",
-      "source": "美國 CISA",
-      "date": "2026-12-08",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
-      "title_zh": "日立能源 RTU500 系列 CMU"
-    },
-    {
-      "title": "Siemens Mendix OIDC Provider",
-      "source": "美國 CISA",
-      "date": "2026-12-08",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
-      "title_zh": "Siemens Mendix OIDC 提供者"
-    },
-    {
-      "title": "CEFALY Connected",
-      "source": "美國 CISA",
-      "date": "2026-12-08",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01"
-    },
-    {
-      "title": "Siemens Desigo CC, Siveillance Control",
-      "source": "美國 CISA",
-      "date": "2026-12-08",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
-      "title_zh": "西門子 Desigo CC、Siveillance Control"
-    },
-    {
-      "title": "Siemens Mendix Runtime",
-      "source": "美國 CISA",
-      "date": "2026-12-08",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
-      "title_zh": "Siemens Mendix 執行階段"
-    },
-    {
-      "title": "Siemens Industrial Edge",
-      "source": "美國 CISA",
-      "date": "2026-12-08",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
-      "title_zh": "西門子工業邊緣運算"
-    },
-    {
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "source": "美國 CISA",
-      "date": "2026-12-07",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "title_zh": "CISA 將一個已知遭攻擊的漏洞新增至目錄中"
-    },
-    {
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "source": "美國 CISA",
-      "date": "2026-12-04",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "title_zh": "CISA 將三項已知遭攻擊的漏洞新增至目錄"
-    },
-    {
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "source": "美國 CISA",
-      "date": "2026-12-03",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "title_zh": "CISA 將一個已知遭攻擊的漏洞新增至目錄"
-    },
-    {
-      "title": "Defense Critical Infrastructure Community Coordination Guide",
-      "source": "美國 CISA",
-      "date": "2026-12-02",
-      "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
-      "title_zh": "國防關鍵基礎設施社群協調指南"
     },
     {
       "title": "NCSC advises urgent action on migration to post-quantum cryptography",
@@ -187,24 +16,130 @@
       "title_zh": "英國國家網路安全中心 (NCSC) 建議緊急採取行動，以遷移至後量子密碼學"
     },
     {
-      "title": "OFFIS DCMTK (DICOM Toolkit) (Update A)",
-      "source": "美國 CISA",
+      "title": "NCSC statement on recent post-quantum cryptography research",
+      "source": "英國 NCSC",
       "date": "2026-12-01",
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
-      "title_zh": "OFFIS DCMTK (DICOM 工具組) (更新 A)"
+      "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+      "title_zh": "英國國家網路安全中心 (NCSC) 關於近期後量子密碼學研究的宣告"
     },
     {
-      "title": "Nextgen Healthcare Mirth Connect (Update A)",
-      "source": "美國 CISA",
-      "date": "2026-12-01",
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
-      "title_zh": "Nextgen Healthcare Mirth Connect（更新 A）"
+      "title": "NCSC scheme will help critical organisations test their cyber defences",
+      "source": "英國 NCSC",
+      "date": "2026-11-11",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-scheme-help-critical-organisations-test-their-cyber-defences",
+      "title_zh": "英國國家網路安全中心 (NCSC) 計畫將協助關鍵組織測試其網路防禦能力"
     },
     {
-      "title": "WAGO OS Linux",
-      "source": "美國 CISA",
-      "date": "2026-12-01",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01"
+      "title": "Cyber chief: UK facing AI-powered attacks on critical infrastructure within two years",
+      "source": "英國 NCSC",
+      "date": "2026-11-03",
+      "url": "https://www.ncsc.gov.uk/news/cyber-chief-uk-facing-ai-powered-attacks-on-critical-infrastructure-in-two-years",
+      "title_zh": "網路安全主管：英國將在兩年內面臨針對關鍵基礎設施的 AI 攻擊"
+    },
+    {
+      "title": "Critical security issue affecting PHP",
+      "source": "英國 NCSC",
+      "date": "2026-10-21",
+      "url": "https://www.ncsc.gov.uk/news/critical-security-issue-affecting-php",
+      "title_zh": "影響 PHP 的重大安全性問題"
+    },
+    {
+      "title": "China-linked malicious actors called out by UK and international partners for targeting sensitive data globally",
+      "source": "英國 NCSC",
+      "date": "2026-10-08",
+      "url": "https://www.ncsc.gov.uk/news/china-linked-actors-called-out-by-uk-and-international-partners-for-targeting-sensitive-data",
+      "title_zh": "英國與國際夥伴指控與中國有關的惡意行為者在全球範圍內鎖定敏感資料"
+    },
+    {
+      "title": "Incident affecting ASOS customers",
+      "source": "英國 NCSC",
+      "date": "2026-10-06",
+      "url": "https://www.ncsc.gov.uk/news/incident-affecting-asos-customers",
+      "title_zh": "影響 ASOS 客戶的事件"
+    },
+    {
+      "title": "Exploitation of vulnerabilities affecting Citrix NetScaler ADC and Citrix NetScaler Gateway",
+      "source": "英國 NCSC",
+      "date": "2026-09-28",
+      "url": "https://www.ncsc.gov.uk/news/exploitation-of-vulnerabilities-affecting-citrix-netscaler-adc-and-citrix-netscaler-gateway",
+      "title_zh": "對影響 Citrix NetScaler ADC 和 Citrix NetScaler Gateway 的漏洞進行攻擊"
+    },
+    {
+      "title": "Iranian cyber targeting of dissidents, activists and journalists",
+      "source": "英國 NCSC",
+      "date": "2026-09-15",
+      "url": "https://www.ncsc.gov.uk/news/iranian-cyber-targeting-of-dissidents-activists-and-journalists",
+      "title_zh": "伊朗對異議人士、社運人士和記者的網路攻擊"
+    },
+    {
+      "title": "UK and allies expose spyware used by Iranian state actors to target dissidents, activists and journalists",
+      "source": "英國 NCSC",
+      "date": "2026-09-15",
+      "url": "https://www.ncsc.gov.uk/news/uk-allies-expose-spyware-iranian-state-actors-target-dissidents-activists-journalists",
+      "title_zh": "英國與盟國揭露伊朗國家行為者使用間諜軟體鎖定異議人士、活動人士與記者"
+    },
+    {
+      "title": "Disruptive cyber activity highlights risk from internet-exposed systems and edge devices",
+      "source": "英國 NCSC",
+      "date": "2026-08-27",
+      "url": "https://www.ncsc.gov.uk/news/disruptive-cyber-activity-highlights-risk-from-internet-exposed-systems-and-edge-devices",
+      "title_zh": "破壞性網路活動凸顯了暴露於網路的系統與邊緣裝置所帶來的風險"
+    },
+    {
+      "title": "NCSC statement in response to recent incidents resulting from frontier AI evaluations",
+      "source": "英國 NCSC",
+      "date": "2026-08-04",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-statement-in-response-to-recent-incidents-resulting-from-frontier-ai-evaluations",
+      "title_zh": "國家網路安全中心 (NCSC) 對於近期因尖端人工智慧評估所導致事件的回應宣告"
+    },
+    {
+      "title": "UK and partners expose Russian state-supported actors for new ‘zero-click’ phishing campaign targeting Western organisations",
+      "source": "英國 NCSC",
+      "date": "2026-07-23",
+      "url": "https://www.ncsc.gov.uk/news/uk-and-partners-expose-russian-state-supported-actors-for-new-zero-click-phishing-campaign",
+      "title_zh": "英國與其合作夥伴揭露俄羅斯國家支援的行為者發動針對西方組織的新「零點選」網路釣魚攻擊"
+    },
+    {
+      "title": "UK and Allies urge critical sectors to improve defences against Russian intelligence targeting",
+      "source": "英國 NCSC",
+      "date": "2026-07-13",
+      "url": "https://www.ncsc.gov.uk/news/uk-and-allies-urge-critical-sectors-to-improve-defences-against-russian-intelligence-targeting",
+      "title_zh": "英國與盟國敦促關鍵產業加強防禦，以對抗俄羅斯情報機構的針對性攻擊"
+    },
+    {
+      "title": "The AI shift in cyber risk: why leaders must act now",
+      "source": "英國 NCSC",
+      "date": "2026-06-22",
+      "url": "https://www.ncsc.gov.uk/news/the-ai-shift-in-cyber-risk-why-leaders-must-act-now",
+      "title_zh": "網路風險中的 AI 轉變：領導者為何必須立即採取行動"
+    },
+    {
+      "title": "Alert: NCSC issues advice following global targeting of Fortinet firewalls and VPN gateways",
+      "source": "英國 NCSC",
+      "date": "2026-06-18",
+      "url": "https://www.ncsc.gov.uk/news/advice-following-global-targeting-of-fortinet-firewalls-and-vpn-gateways",
+      "title_zh": "警示：針對全球 Fortinet 防火牆和 VPN 閘道的攻擊，英國國家網路安全中心 (NCSC) 發布了相關建議"
+    },
+    {
+      "title": "NCSC CEO: Hostile states linked to three-quarters of cyber attacks affecting UK's critical systems",
+      "source": "英國 NCSC",
+      "date": "2026-06-17",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-ceo-hostile-states-linked-to-three-quarters-of-cyber-attacks",
+      "title_zh": "英國國家網路安全中心 (NCSC) 執行長：敵對國家與影響英國關鍵系統的四分之三網路攻擊有關"
+    },
+    {
+      "title": "NCSC: Leave passwords in the past - passkeys are the future",
+      "source": "英國 NCSC",
+      "date": "2026-04-23",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-leave-passwords-in-the-past-passkeys-are-the-future",
+      "title_zh": "英國國家網路安全中心 (NCSC)：讓密碼成為過去式，通行金鑰才是未來趨勢"
+    },
+    {
+      "title": "International cyber agencies share fresh advice to defend against China-linked covert networks",
+      "source": "英國 NCSC",
+      "date": "2026-04-23",
+      "url": "https://www.ncsc.gov.uk/news/international-cyber-agencies-fresh-advice-defend-against-china-linked-covert-networks",
+      "title_zh": "國際網路安全機構分享最新建議，以防範與中國有關的秘密網路"
     }
   ]
 }
