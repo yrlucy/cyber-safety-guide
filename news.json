@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T01:39:34+00:00",
+  "updated_at": "2026-12-17T01:30:39+00:00",
   "items": [
     {
       "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
@@ -128,18 +128,18 @@
       "title_zh": "英國國家網路安全中心 (NCSC) 執行長：敵對國家與影響英國關鍵系統的四分之三網路攻擊有關"
     },
     {
-      "title": "NCSC: Leave passwords in the past - passkeys are the future",
+      "title": "Executive Summary: Defending against China-nexus covert networks of compromised devices",
       "source": "英國 NCSC",
       "date": "2026-04-23",
-      "url": "https://www.ncsc.gov.uk/news/ncsc-leave-passwords-in-the-past-passkeys-are-the-future",
-      "title_zh": "英國國家網路安全中心 (NCSC)：讓密碼成為過去式，通行金鑰才是未來趨勢"
+      "url": "https://www.ncsc.gov.uk/news/executive-summary-defending-against-china-nexus-covert-networks-of-compromised-devices",
+      "title_zh": "執行摘要：防禦與中國有關聯的受損裝置秘密網路"
     },
     {
-      "title": "International cyber agencies share fresh advice to defend against China-linked covert networks",
+      "title": "Defending against China-nexus covert networks of compromised devices",
       "source": "英國 NCSC",
       "date": "2026-04-23",
-      "url": "https://www.ncsc.gov.uk/news/international-cyber-agencies-fresh-advice-defend-against-china-linked-covert-networks",
-      "title_zh": "國際網路安全機構分享最新建議，以防範與中國有關的秘密網路"
+      "url": "https://www.ncsc.gov.uk/news/defending-against-china-nexus-covert-networks-of-compromised-devices",
+      "title_zh": "防範與中國有關的受損裝置秘密網路"
     }
   ]
 }
