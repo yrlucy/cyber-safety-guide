@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T01:30:39+00:00",
+  "updated_at": "2026-12-22T06:55:30+00:00",
   "items": [
     {
       "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
@@ -65,18 +65,18 @@
       "title_zh": "對影響 Citrix NetScaler ADC 和 Citrix NetScaler Gateway 的漏洞進行攻擊"
     },
     {
-      "title": "Iranian cyber targeting of dissidents, activists and journalists",
-      "source": "英國 NCSC",
-      "date": "2026-09-15",
-      "url": "https://www.ncsc.gov.uk/news/iranian-cyber-targeting-of-dissidents-activists-and-journalists",
-      "title_zh": "伊朗對異議人士、社運人士和記者的網路攻擊"
-    },
-    {
       "title": "UK and allies expose spyware used by Iranian state actors to target dissidents, activists and journalists",
       "source": "英國 NCSC",
       "date": "2026-09-15",
       "url": "https://www.ncsc.gov.uk/news/uk-allies-expose-spyware-iranian-state-actors-target-dissidents-activists-journalists",
       "title_zh": "英國與盟國揭露伊朗國家行為者使用間諜軟體鎖定異議人士、活動人士與記者"
+    },
+    {
+      "title": "Iranian cyber targeting of dissidents, activists and journalists",
+      "source": "英國 NCSC",
+      "date": "2026-09-15",
+      "url": "https://www.ncsc.gov.uk/news/iranian-cyber-targeting-of-dissidents-activists-and-journalists",
+      "title_zh": "伊朗對異議人士、社運人士和記者的網路攻擊"
     },
     {
       "title": "Disruptive cyber activity highlights risk from internet-exposed systems and edge devices",
@@ -128,18 +128,18 @@
       "title_zh": "英國國家網路安全中心 (NCSC) 執行長：敵對國家與影響英國關鍵系統的四分之三網路攻擊有關"
     },
     {
-      "title": "Executive Summary: Defending against China-nexus covert networks of compromised devices",
+      "title": "NCSC: Leave passwords in the past - passkeys are the future",
       "source": "英國 NCSC",
       "date": "2026-04-23",
-      "url": "https://www.ncsc.gov.uk/news/executive-summary-defending-against-china-nexus-covert-networks-of-compromised-devices",
-      "title_zh": "執行摘要：防禦與中國有關聯的受損裝置秘密網路"
+      "url": "https://www.ncsc.gov.uk/news/ncsc-leave-passwords-in-the-past-passkeys-are-the-future",
+      "title_zh": "英國國家網路安全中心 (NCSC)：讓密碼成為過去式，通行金鑰才是未來趨勢"
     },
     {
-      "title": "Defending against China-nexus covert networks of compromised devices",
+      "title": "International cyber agencies share fresh advice to defend against China-linked covert networks",
       "source": "英國 NCSC",
       "date": "2026-04-23",
-      "url": "https://www.ncsc.gov.uk/news/defending-against-china-nexus-covert-networks-of-compromised-devices",
-      "title_zh": "防範與中國有關的受損裝置秘密網路"
+      "url": "https://www.ncsc.gov.uk/news/international-cyber-agencies-fresh-advice-defend-against-china-linked-covert-networks",
+      "title_zh": "國際網路安全機構分享最新建議，以防範與中國有關的秘密網路"
     }
   ]
 }
