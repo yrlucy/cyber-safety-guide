@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-29T07:32:55+00:00",
+  "updated_at": "2026-12-30T06:58:51+00:00",
   "items": [
+    {
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "source": "美國 CISA",
+      "date": "2026-12-29",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "title_zh": "CISA 將四項已知遭利用的漏洞加入目錄"
+    },
     {
       "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
       "source": "美國 CISA",
@@ -190,13 +197,6 @@
       "date": "2026-12-15",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
       "title_zh": "Siemens SIMATIC S7 PLC Web 伺服器"
-    },
-    {
-      "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
-      "source": "美國 CISA",
-      "date": "2026-12-15",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
-      "title_zh": "Schneider Electric Modicon、PacDrive、EcoStruxure 微電網、電池儲能系統"
     },
     {
       "title": "Schneider Electric Google Brotli Decoder",
