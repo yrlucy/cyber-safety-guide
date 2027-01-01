@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-31T07:03:12+00:00",
+  "updated_at": "2027-01-01T07:27:31+00:00",
   "items": [
+    {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "source": "美國 CISA",
+      "date": "2026-12-31",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "title_zh": "CISA 將一個已知受攻擊的漏洞新增至目錄"
+    },
     {
       "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
       "source": "美國 CISA",
@@ -136,20 +143,6 @@
       "title_zh": "CISA 將 22 個已知遭攻擊的漏洞新增至目錄"
     },
     {
-      "title": "Schneider Electric Google Brotli Decoder",
-      "source": "美國 CISA",
-      "date": "2026-12-15",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
-      "title_zh": "Schneider Electric Google Brotli 解碼器"
-    },
-    {
-      "title": "Siemens debsbom",
-      "source": "美國 CISA",
-      "date": "2026-12-15",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
-      "title_zh": "西門子 debsbom"
-    },
-    {
       "title": "Siemens SIMATIC S7 PLCs Web Server",
       "source": "美國 CISA",
       "date": "2026-12-15",
@@ -157,11 +150,11 @@
       "title_zh": "Siemens SIMATIC S7 PLC Web 伺服器"
     },
     {
-      "title": "Siemens Tecnomatix Plant Simulation",
+      "title": "Siemens debsbom",
       "source": "美國 CISA",
       "date": "2026-12-15",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
-      "title_zh": "西門子 Tecnomatix Plant Simulation"
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+      "title_zh": "西門子 debsbom"
     },
     {
       "title": "Schneider Electric PowerLogic Engineering Suite",
@@ -176,6 +169,13 @@
       "date": "2026-12-15",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
       "title_zh": "西門子 WIBU CodeMeter Runtime"
+    },
+    {
+      "title": "Siemens Tecnomatix Plant Simulation",
+      "source": "美國 CISA",
+      "date": "2026-12-15",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+      "title_zh": "西門子 Tecnomatix Plant Simulation"
     },
     {
       "title": "Siemens Building X Access for Android/iOS",
